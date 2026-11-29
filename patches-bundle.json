@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-11-22T22:54:33",
-  "description": "## 1.0.0 (2026-11-22)\n\n### 🐛 Bug Fixes\n\n* mark Gradle wrapper executable ([18996d1](https://github.com/asteeky/Kageroll-archive/commit/18996d1279bfeb7f85e2e5d188238f9acbba130d))",
-  "download_url": "https://github.com/asteeky/Kageroll-archive/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-11-29T17:15:16",
+  "description": "Archived Kageroll 1.6.0 patch bundle for Crunchyroll Android 3.129.1, for use with Morphe Manager.",
+  "download_url": "https://github.com/asteeky/Kageroll-archive/releases/download/v1.6.0/patches-1.6.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.6.0"
 }

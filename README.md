@@ -10,16 +10,16 @@ This is an independent project, not affiliated with or endorsed by Crunchyroll o
 
 ### How to use these patches
 
-Click the button below, or manually add this repo URL to Morphe Manager: https://github.com/Ikuradachi/Kageroll
+Click the button below, or manually add this repo URL to Morphe Manager: https://github.com/asteeky/Kageroll-archive
 
-<a href="https://morphe.software/add-source?github=Ikuradachi/Kageroll">
+<a href="https://morphe.software/add-source?github=asteeky/Kageroll-archive">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0](https://github.com/asteeky/Kageroll-archive/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;23 patches total
+> **[v1.6.0](https://github.com/asteeky/Kageroll-archive/releases/tag/v1.6.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;23 patches total
 <details open>
 <summary>📦 Crunchyroll&nbsp;&nbsp;•&nbsp;&nbsp;23 patches</summary>
 <br>
